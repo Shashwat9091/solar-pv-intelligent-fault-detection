@@ -1,0 +1,11 @@
+string_id,inverter_id,inverter_type,p_rated_w
+STR-001,DEMO-A,Analog,5000
+STR-002,DEMO-A,Analog,5000
+STR-006,DEMO-A,Analog,5000
+STR-003,DEMO-B,Analog,5000
+STR-004,DEMO-B,Analog,5000
+STR-005,DEMO-C,Analog,5000
+STR-007,DEMO-D,Analog,6000
+STR-008,DEMO-D,Analog,6000
+STR-D01,DEMO-E,Status,
+STR-D02,DEMO-F,Status,
